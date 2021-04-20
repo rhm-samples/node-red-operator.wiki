@@ -18,7 +18,7 @@ This guide will walk you through the quick setup process, including the steps to
 
 Before you get started with installing the Operator, see [Red Hat Marketplace Docs](https://marketplace.redhat.com/en-us/documentation/clusters) for information on registering your cluster and creating a namespace.
 
-### Procedure
+Ready?  Let's begin...
 
 1. Login to OpenShift console.
 2. Create a namespace with name **`nodered`**.
