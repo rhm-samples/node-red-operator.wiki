@@ -82,16 +82,17 @@ To get started,
 
 4. Verify the specification details and click Create button. Wait for the request to complete.
 
-> **Note that** the following fields in a YAML specification are mandatory: a. adminpassword, b. size, and c. secretkey.
+> **Note that** these 3 fields in a YAML specification are mandatory: a. adminpassword, b. size, and c. secretkey.
 
 ***
 ![Point to Remember](https://github.com/rhm-samples/node-red-operator/blob/master/_images/info-icon.jpg)
 
 Remember the following points for **persistentvolume:** field in the YAML spec:
-a. If enabled: is set true, then all the following sub values are mandatory to be declared by the user. 
-b. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
-c. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
-d. This allows the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
+
+1. If enabled: is set true, then all the following sub values are mandatory to be declared by the user. 
+2. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
+3. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
+4. This allows the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
 
 ***
 
