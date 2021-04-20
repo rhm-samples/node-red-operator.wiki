@@ -4,17 +4,17 @@ This guide will walk you through the quick setup process, including the steps to
 
 ***
 #### Contents
-* **[Step 1. Prerequisites](#step-1-prerequisites)**
-* **Step 2: Operator installation from Red Hat Marketplace**
-* **Step 3: Verification of operator installation**
-* **Step 4: Application installation**
-* **Step 5: Hello World Example**
+**[Step 1. Prerequisites](#step-1-prerequisites)**
+**[Step 2. Operator installation from Red Hat Marketplace](#step-2-operator-installation-from-red-hat-marketplace)**
+**[Step 3. Verification of operator installation](#step-3-verification-of-operator-installation)**
+**[Step 4. Application installation](#step-4-application-installation)**
+**[Step 5. Hello World example](#step-5-hellow-world-example)**
 ***
 
 ## Step 1. Prerequisites
 • Basic Understanding of OpenShift and command line knowledge.
 
-## Step 2: Operator installation from Red Hat Marketplace
+## Step 2. Operator installation from Red Hat Marketplace
 
 Before you get started with installing the Operator, see [Red Hat Marketplace Docs](https://marketplace.redhat.com/en-us/documentation/clusters) for information on registering your cluster and creating a namespace.
 
