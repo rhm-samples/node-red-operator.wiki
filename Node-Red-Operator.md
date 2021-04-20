@@ -7,7 +7,7 @@ This guide will walk you through the quick setup process, including the steps to
 * **Quick Start Setup**
 * **Step 1: Prerequisites**
 * **Step 2: Operator installation from Red Hat Marketplace**
-*** Step 3: Verification of operator installation**
+* ** Step 3: Verification of operator installation**
 * **Step 4: Application installation**
 * **Step 5: Hello World Example**
 
