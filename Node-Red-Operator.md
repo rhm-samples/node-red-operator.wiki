@@ -58,8 +58,8 @@ type: Opaque
 
 ## Step 3. Verification of Operator Installation
 
-1. To check if your Operator has been successfully installed, go to Installed Operators.
-   You should see Node-RED Operator in the list, upon successful installation.
+1. To check if your Operator has been successfully installed, go to _Installed Operators_.
+   You should see `Node-RED Operator` in the list, upon successful installation.
 
 ![Operator Verification](https://github.com/rhm-samples/node-red-operator/blob/master/_images/Opr_verify1.png)
 
@@ -78,11 +78,11 @@ To get started,
 
 ![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install__2create.png)
 
-3. Choose Configure via YAML View. 
+3. Choose _Configure via YAML View_ option. 
 
 ![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install__3_yaml.png)
 
-4. Verify the specification details and click Create button. Wait for the request to complete.
+4. Verify the specification details and click **Create** button. Wait for the request to complete.
 
 ***
 ![Point to Remember](https://github.com/rhm-samples/node-red-operator/blob/master/_images/info-icon.jpg) **Remember!** While entering configuration data,
@@ -93,7 +93,7 @@ To get started,
    3. secretkey
 
 2. For **persistentvolume:** field,
-   1. If you set `enabled: true`, then all the following sub values are mandatory to be declared by the user. 
+   1. If you set `enabled: true`, then all the sub values are mandatory to be declared by the user. 
    2. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
    3. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
    4. This allows the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
@@ -129,7 +129,7 @@ While this section covers a very simple example, let’s talk about some core co
 * **Payload**: A generic message property which the nodes use by default.
 * **Flows**: A collection of connected nodes through which the messages pass.
 
-> Next, we will create a sample flow that demonstrates Inject, Debug, and Function nodes.
+> Next, we will create a sample flow that demonstrates **Inject, Debug, and Function nodes**.
 
 ### 1. Access the Editor
 While Node-RED is running, you can open the editor in the web browser.
@@ -145,7 +145,7 @@ The Inject node allows you to inject your messages into a flow.
 
 ![Hello World Inject Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-1.png)
 
-4. Enter Hello World in the text field.
+4. Enter "Hello World" in the text field.
 
 ![Hello World Inject Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-2.png)
 
@@ -200,7 +200,7 @@ You will see pop-up alert message “Successfully Injected: Hello World”.
 
 ![Inject-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_inject_s.png)
 
-A “Hello, world!” message should appear in the debug window on the right-hand side.
+Meanwhile, you should be able to see “Hello, world!” message in the debug window on the right-hand side.
 
 ![Message Hello World](https://github.com/rhm-samples/node-red-operator/blob/master/_images/hellow_msg.png)
 
@@ -216,7 +216,7 @@ The Function node allows you to pass your message through a JavaScript function.
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_detail.png)
 
 3. Enter “Add time to msg” in the Name field.
-4. Copy the following code into the function field:
+4. Copy the given code into the function field.
 
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_code.png)
 
@@ -231,3 +231,11 @@ The Function node allows you to pass your message through a JavaScript function.
 In the Debug tab, you should see the new output. E.g. Hello World The time is 4:57:44 AM.
 
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/flow_msg.png)
+
+## What You've Learned
+
+The guide is structured according to the stages in the Node-RED Operator installation and deployment process. 
+Beginning with step by step instructions for installing operator from Red Hat Marketplace to further creating Node-RED instance; it concludes with explanation of a sample flow that demonstrates:
+-	How the Inject node can be used to trigger a flow?
+-	How the Debug node displays messages in the sidebar?
+-	How the Function node can be used to write custom JavaScript to run against messages?
