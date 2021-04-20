@@ -9,7 +9,7 @@ This guide will walk you through the quick setup process, including the steps to
 * **[Step 3. Verification of operator installation](#step-3-verification-of-operator-installation)**
 * **[Step 4. Application installation](#step-4-application-installation)**
 * **[Step 5. Hello World example](#step-5-hellow-world-example)**
-* **[What You've Learned](#what-you-ve-learned)
+* **[What You've Learned](#what-youve-learned)**
 ***
 
 ## Step 1. Prerequisites
