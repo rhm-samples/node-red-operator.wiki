@@ -49,7 +49,7 @@ type: Opaque
 ![Operator Install Details](https://github.com/rhm-samples/node-red-operator/blob/master/_images/operator_install_3.png)
 
 7. Choose the below options:
-   1. Update channel is selected as _**alpha**_ by default.
+   1. Update Channel is selected as _**alpha**_ by default.
    2. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select **_node-red_** from the list of installed namespaces.
    3. On the Approval Strategy section, select **_Automatic_**. The approval strategy corresponds to how you want to process operator upgrades.
 
@@ -61,3 +61,12 @@ type: Opaque
    You should see Node-RED Operator in the list, upon successful installation.
 
 ![Operator Verification](https://github.com/rhm-samples/node-red-operator/blob/master/_images/Opr_verify1.png)
+
+2. Verify status for Operator is Succeeded.
+3. Click the Operator name to open details.
+
+## Step 4. Application Installation
+
+To get started,
+1. Select `<Node-RED>` from the list of Provided APIs.
+
