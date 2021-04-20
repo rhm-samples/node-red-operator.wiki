@@ -84,9 +84,8 @@ To get started,
 
 
 ***
-![Point to Remember](https://github.com/rhm-samples/node-red-operator/blob/master/_images/info-icon.jpg) **Remember**
-
-While entering configuration data, 
+![Point to Remember](https://github.com/rhm-samples/node-red-operator/blob/master/_images/info-icon.jpg) **Remember!** While entering configuration data,
+ 
 1. The following are the required fields:
    1. adminpassword
    2. size
