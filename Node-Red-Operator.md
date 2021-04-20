@@ -182,4 +182,8 @@ Now that the nodes only exist in the editor, we need to deploy them to the serve
 
 1. Click the Deploy button.
 
-![Deploy](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_app.png)
+![Deploy](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy-app.png)
+
+You will see a pop-up displaying the message “Successfully deployed”.
+
+![Deploy](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_success.png)
