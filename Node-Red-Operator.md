@@ -175,5 +175,11 @@ This connects the Inject node and the Debug node together.
 
 #### Flow Information Sidebar
 
-![Flow Information Sidebar](https://github.com/rhm-samples/node-red-operator/blob/master/_images/flow_msg.png)
+![Flow Information Sidebar](https://github.com/rhm-samples/node-red-operator/blob/master/_images/nodestr.png)
 
+### 5. Deploy and Run
+Now that the nodes only exist in the editor, we need to deploy them to the server.
+
+1. Click the Deploy button.
+
+![Deploy](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_app.png)
