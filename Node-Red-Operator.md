@@ -4,14 +4,14 @@ This guide will walk you through the quick setup process, including the steps to
 
 ***
 #### Contents
-* **[Step 1: Prerequisites](#step1)**
+* **[Step 1: Prerequisites](.#step1---prerequisites)**
 * **Step 2: Operator installation from Red Hat Marketplace**
 * **Step 3: Verification of operator installation**
 * **Step 4: Application installation**
 * **Step 5: Hello World Example**
 ***
 
-## Step 1: Prerequisites
+## Step 1- Prerequisites
 • Basic Understanding of OpenShift and command line knowledge.
 
 ## Step 2: Operator installation from Red Hat Marketplace
