@@ -74,11 +74,11 @@ To get started,
 
 2. On the Operator Details window, click the **Create NodeRed** button. This will open a new window – Create NodeRed.
 
-![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install_2create.png)
+![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install__2create.png)
 
 3. Choose Configure via YAML View. 
 
-![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install_3yaml.png)
+![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install__3_yaml.png)
 
 4. Verify the specification details and click Create button. Wait for the request to complete.
 > **Note that** the following fields in a YAML specification are mandatory -
