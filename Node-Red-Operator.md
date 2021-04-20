@@ -186,4 +186,38 @@ Now that the nodes only exist in the editor, we need to deploy them to the serve
 
 You will see a pop-up displaying the message “Successfully deployed”.
 
-![Deploy](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_success.png)
+![Deploy-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_success.png)
+
+2. On the right-hand side of editor window, click the Debug tab.
+
+![Debug-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_msg.png)
+
+3. Click the Inject node’s button (a blue square visible to the left of Inject node). Checking this button will inject the message into the flow.
+
+![Inject-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_inject.png)
+
+You will see pop-up alert message “Successfully Injected: Hello World”.
+
+![Inject-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_inject.png)
+
+A “Hello, world!” message should appear in the debug window on the right-hand side.
+
+![Message Hello World](https://github.com/rhm-samples/node-red-operator/blob/master/_images/hellow_msg.png)
+
+### 6. Add a Function Node
+The Function node allows you to pass your message through a JavaScript function.
+
+1. Delete the existing wire connecting Inject node and Debug node and insert a **Function node** in between these nodes.
+
+![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_add.png)
+
+2. Double-click on the Function node to bring up the edit dialog. 
+
+![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_detail.png)
+
+3. Enter “Add time to msg” in the Name field.
+4. Copy the following code into the function field:
+
+![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_code.png)
+
+5. Click **Done**.
