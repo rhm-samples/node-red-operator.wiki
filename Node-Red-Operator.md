@@ -14,11 +14,11 @@ This guide will walk you through the quick setup process, including the steps to
 ## Step 1. Prerequisites
 • Basic Understanding of OpenShift and command line knowledge.
 
-## Step 2. Operator installation from Red Hat Marketplace
+## Step 2. Operator Installation from Red Hat Marketplace
 
 Before you get started with installing the Operator, see [Red Hat Marketplace Docs](https://marketplace.redhat.com/en-us/documentation/clusters) for information on registering your cluster and creating a namespace.
 
-### Quick Installation Steps
+### Quick Steps
 
 1. Login to OpenShift console.
 2. Create a namespace with name **nodered**.
@@ -53,4 +53,6 @@ type: Opaque
    b. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select node-red from the list of installed namespaces.
    c. On the Approval Strategy section, select Automatic. The approval strategy corresponds to how you want to process operator upgrades.
 
-8. Click **Install**. It may take several minutes for installation to complete. 
+8. Click **Install**. It may take several minutes for installation to complete.
+
+## Step 3. Verification of Operator Installation
