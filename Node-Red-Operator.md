@@ -41,7 +41,5 @@ type: Opaque
 
 4. On the main menu, click **OperatorHub > All Items**.
 
-[[https://github.com/rhm-samples/node-red-operator/tree/master/_images/operator_install_1.png]]
-
 ![Operator Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/operator_install_1.png)
 
