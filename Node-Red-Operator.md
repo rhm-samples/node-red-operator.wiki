@@ -235,7 +235,8 @@ In the Debug tab, you should see the new output. E.g. Hello World The time is 4:
 
 ## What You've Learned
 
-The guide is structured according to the stages in the Node-RED Operator installation and deployment process. 
+The guide is structured according to the stages in the Node-RED Operator installation and deployment process.
+
 Beginning with step by step instructions for installing operator from Red Hat Marketplace to further creating Node-RED instance; it concludes with explanation of a sample flow that demonstrates:
 -	How the Inject node can be used to trigger a flow?
 -	How the Debug node displays messages in the sidebar?
