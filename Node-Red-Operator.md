@@ -1,6 +1,6 @@
 ## Quick Start Setup
 
-This guide will walk you through the quick setup process, including the steps to install the operator from Red Hat Marketplace. This guide includes concise instructions that help you get going through the `Node-RED` installation process to running a sample application using Node-RED Operator.
+This guide will walk you through the quick setup process, including the steps to install the operator from Red Hat Marketplace. This guide includes concise instructions that help you get going through the Node-RED installation process to running a sample application using Node-RED Operator.
 
 ***
 #### Contents
@@ -21,7 +21,7 @@ Before you get started with installing the Operator, see [Red Hat Marketplace Do
 ### Quick Steps
 
 1. Login to OpenShift console.
-2. Create a namespace with name **nodered**.
+2. Create a namespace with name **`nodered`**.
 3. In this namespace, create the following Secret:
 
 ```
