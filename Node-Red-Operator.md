@@ -68,5 +68,28 @@ type: Opaque
 ## Step 4. Application Installation
 
 To get started,
-1. Select `<Node-RED>` from the list of Provided APIs.
+1. Select `Node-RED` from the list of Provided APIs.
+
+![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install_1.png)
+
+2. On the Operator Details window, click the **Create NodeRed** button. This will open a new window – Create NodeRed.
+
+![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install_2create.png)
+
+3. Choose Configure via YAML View. 
+
+![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install_3yaml.png)
+
+4. Verify the specification details and click Create button. Wait for the request to complete.
+> **Note that** the following fields in a YAML specification are mandatory -
+a.	adminpassword
+b.	size
+c.	secretkey
+Also, for persistentvolume:
+•	If enabled: is set true, then all the following sub values are mandatory to be declared by the user. 
+•	The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
+•	If the user needs to use backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
+•	Enabling persistent volume lets the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
+
+
 
