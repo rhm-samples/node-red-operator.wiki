@@ -85,11 +85,11 @@ To get started,
 > **Note that** the following fields in a YAML specification are mandatory: a. adminpassword, b. size, and c. secretkey. 
 
 ```
-For _persistentvolume:_
-* If enabled: is set true, then all the following sub values are mandatory to be declared by the user. 
-* The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
-* If the user needs to use backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
-* Enabling persistent volume lets the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
+For persistentvolume: field,
+a. If enabled: is set true, then all the following sub values are mandatory to be declared by the user. 
+b. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
+c. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
+d. This allows the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
 ```
 5. Select the created instance of NodeRed to view its progress. You can see the status “Installing” on the top.
 
