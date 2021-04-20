@@ -198,7 +198,7 @@ You will see a pop-up displaying the message “Successfully deployed”.
 
 You will see pop-up alert message “Successfully Injected: Hello World”.
 
-![Inject-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_inject.png)
+![Inject-flow](https://github.com/rhm-samples/node-red-operator/blob/master/_images/deploy_inject_s.png)
 
 A “Hello, world!” message should appear in the debug window on the right-hand side.
 
@@ -223,3 +223,11 @@ The Function node allows you to pass your message through a JavaScript function.
 5. Click **Done**.
 
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_done.png)
+
+6. Click **Deploy**.
+
+7. Click the Inject node’s button.
+
+In the Debug tab, you should see the new output. E.g. Hello World The time is 4:57:44 AM.
+
+![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/flow_msg.png)
