@@ -40,3 +40,6 @@ type: Opaque
 > Note: This secret is shared with QA for testing only and is not intended for distribution to the customers.
 
 4. On the main menu, click **OperatorHub > All Items**.
+
+![Install Operator](https://github.com/rhm-samples/node-red-operator/tree/master/_images)
+
