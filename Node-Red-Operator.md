@@ -49,9 +49,9 @@ type: Opaque
 ![Operator Install Details](https://github.com/rhm-samples/node-red-operator/blob/master/_images/operator_install_3.png)
 
 7. Choose the below options:
-   a. Update channel is selected as alpha by default.
-   b. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select node-red from the list of installed namespaces.
-   c. On the Approval Strategy section, select Automatic. The approval strategy corresponds to how you want to process operator upgrades.
+   1. Update channel is selected as alpha by default.
+   2. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select node-red from the list of installed namespaces.
+   3. On the Approval Strategy section, select Automatic. The approval strategy corresponds to how you want to process operator upgrades.
 
 8. Click **Install**. It may take several minutes for installation to complete.
 
