@@ -139,18 +139,41 @@ While Node-RED is running, you can open the editor in the web browser.
 ### 2. Add an Inject Node
 The Inject node allows you to inject your messages into a flow.
 
-1. From the node palette of the Node-RED editor, select an Inject node and drag it onto the workspace.
+1. From the node palette of the Node-RED editor, select an **Inject node** and drag it onto the workspace.
 2. Double-click the node to open the “Edit inject node” view.
 3. For the Payload field, select **string**.
 
-![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-1.png)
+![Hello World Inject Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-1.png)
 
 4. Enter Hello World in the text field.
 
-![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-2.png)
+![Hello World Inject Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-2.png)
 
 5. Click **Done**.
 
-![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-3.png)
+![Hello World Inject Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-3.png)
 
 This will display the text “Hello World” in the workspace.
+
+### 3. Add a Debug Node
+The Debug node triggers message display to the Debug console window. 
+> By default, it shows the payload of the Inject node’s message, but you can also view the entire message object.
+
+1. From the node palette, select a **Debug node**.
+2. Drag it onto the flow, and then place it below to the right-hand side of the Inject node.
+
+![Hello World Debug Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/debug-add.png)
+
+### 4. Wire the Nodes Together
+This connects the Inject node and the Debug node together.
+1. Move the mouse cursor over the Inject node’s output port.
+2. Left-click and drag the wire over to the Debug node’s input port 
+
+![Hello World Wire the Nodes](https://github.com/rhm-samples/node-red-operator/blob/master/_images/wire-add.png)
+
+> A gray wire should appear showing the connection between Inject node and Debug node. The flow is complete.
+
+#### Flow Information Sidebar
+
+![Flow Information Sidebar](https://github.com/rhm-samples/node-red-operator/blob/master/_images/flow_msg.png)
+
