@@ -56,3 +56,8 @@ type: Opaque
 8. Click **Install**. It may take several minutes for installation to complete.
 
 ## Step 3. Verification of Operator Installation
+
+1. To check if your Operator has been successfully installed, go to Installed Operators.
+   You should see Node-RED Operator in the list, upon successful installation.
+
+![Operator Verification](https://github.com/rhm-samples/node-red-operator/blob/master/_images/Opr_verify1.png)
