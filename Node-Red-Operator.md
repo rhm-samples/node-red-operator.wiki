@@ -221,3 +221,5 @@ The Function node allows you to pass your message through a JavaScript function.
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_code.png)
 
 5. Click **Done**.
+
+![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/func_done.png)
