@@ -64,6 +64,7 @@ type: Opaque
 
 2. Verify status for Operator is Succeeded.
 3. Click the Operator name to open details.
+-----------
 
 ## Step 4. Application Installation
 
@@ -91,7 +92,7 @@ To get started,
    2. size
    3. secretkey
 
-2. Configure **persistentvolume:**
+2. For **persistentvolume:** field,
    1. If you set `enabled: true`, then all the following sub values are mandatory to be declared by the user. 
    2. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
    3. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
@@ -116,3 +117,31 @@ This will take you to the Node-RED Login Window.
 8. Click the Login button.
 
 > **You’re now ready to access the Node-RED resources and components.**
+
+-------------
+## Step 5. Hello World Example
+
+While this section covers a very simple example, let’s talk about some core concepts that you need to know first.
+* **Messages**: Objects containing data. Messages flow from node to node and form the basic mechanism by which Node-RED operates.
+* **Nodes**: Either generate a new message or process an incoming message.
+* **Object**: Inside of a node, the message object is called “msg”.
+* **Properties**: Values attached to a message. These values are essentially a variable of number/string/Boolean/array/object type.
+* **Payload**: A generic message property which the nodes use by default.
+* **Flows**: A collection of connected nodes through which the messages pass.
+
+> Next, we will create a sample flow that demonstrates Inject, Debug, and Function nodes.
+
+### 1. Access the Editor
+While Node-RED is running, you can open the editor in the web browser.
+
+![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/edit-dashboard.png)
+
+### 2. Add an Inject Node
+The Inject node allows you to inject your messages into a flow.
+
+1. From the node palette of the Node-RED editor, select an Inject node and drag it onto the workspace.
+2. Double-click the node to open the “Edit inject node” view.
+3. For the Payload field, select string.
+
+![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-1.png)
+
