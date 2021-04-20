@@ -18,7 +18,7 @@ This guide will walk you through the quick setup process, including the steps to
 
 Before you get started with installing the Operator, see [Red Hat Marketplace Docs](https://marketplace.redhat.com/en-us/documentation/clusters) for information on registering your cluster and creating a namespace.
 
-### Quick Steps
+### Procedure
 
 1. Login to OpenShift console.
 2. Create a namespace with name **`nodered`**.
@@ -55,6 +55,7 @@ type: Opaque
 
 8. Click **Install**. It may take several minutes for installation to complete.
 
+
 ## Step 3. Verification of Operator Installation
 
 1. To check if your Operator has been successfully installed, go to Installed Operators.
@@ -64,7 +65,7 @@ type: Opaque
 
 2. Verify status for Operator is Succeeded.
 3. Click the Operator name to open details.
------------
+
 
 ## Step 4. Application Installation
 
@@ -82,7 +83,6 @@ To get started,
 ![Application Installation](https://github.com/rhm-samples/node-red-operator/blob/master/_images/App_install__3_yaml.png)
 
 4. Verify the specification details and click Create button. Wait for the request to complete.
-
 
 ***
 ![Point to Remember](https://github.com/rhm-samples/node-red-operator/blob/master/_images/info-icon.jpg) **Remember!** While entering configuration data,
@@ -118,7 +118,7 @@ This will take you to the Node-RED Login Window.
 
 > **You’re now ready to access the Node-RED resources and components.**
 
--------------
+
 ## Step 5. Hello World Example
 
 While this section covers a very simple example, let’s talk about some core concepts that you need to know first.
@@ -141,7 +141,16 @@ The Inject node allows you to inject your messages into a flow.
 
 1. From the node palette of the Node-RED editor, select an Inject node and drag it onto the workspace.
 2. Double-click the node to open the “Edit inject node” view.
-3. For the Payload field, select string.
+3. For the Payload field, select **string**.
 
 ![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-1.png)
 
+4. Enter Hello World in the text field.
+
+![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-2.png)
+
+5. Click **Done**.
+
+![Hello World Example](https://github.com/rhm-samples/node-red-operator/blob/master/_images/inject-add-3.png)
+
+This will display the text “Hello World” in the workspace.
