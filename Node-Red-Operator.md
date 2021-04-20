@@ -9,7 +9,7 @@ This guide will walk you through the quick setup process, including the steps to
 * **[Step 3. Verification of operator installation](#step-3-verification-of-operator-installation)**
 * **[Step 4. Application installation](#step-4-application-installation)**
 * **[Step 5. Hello World example](#step-5-hellow-world-example)**
-* **[What You've Learned](#what-youve-learned)**
+* **[Summary](#summary)**
 ***
 
 ## Step 1. Prerequisites
@@ -233,9 +233,9 @@ In the Debug tab, you should see the new output. E.g. Hello World The time is 4:
 
 ![Function Node](https://github.com/rhm-samples/node-red-operator/blob/master/_images/flow_msg.png)
 
-## What You've Learned
+## Summary
 
-The guide is structured according to the stages in the Node-RED Operator installation and deployment process.
+This guide is structured according to the stages in the Node-RED Operator installation and deployment process.
 
 Beginning with step by step instructions for installing Node-RED operator Marketplace version to further creating Node-RED instance; it concludes with explanation of a sample flow that demonstrates:
 -	How the Inject node can be used to trigger a flow?
