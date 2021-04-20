@@ -1,7 +1,6 @@
 ## Quick Start Setup
 
-* This guide will walk you through the quick setup process, including the steps to install the operator from Red Hat Marketplace.
-* This guide includes concise instructions that help you get going through the Node-RED installation process to running a sample application using Node-RED Operator.
+This guide will walk you through the quick setup process, including the steps to install the operator from Red Hat Marketplace. This guide includes concise instructions that help you get going through the Node-RED installation process to running a sample application using Node-RED Operator.
 
 ***
 ### Contents
