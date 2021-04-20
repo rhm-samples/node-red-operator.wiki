@@ -4,11 +4,11 @@ This guide will walk you through the quick setup process, including the steps to
 
 ***
 #### Contents
-**[Step 1. Prerequisites](#step-1-prerequisites)**
-**[Step 2. Operator installation from Red Hat Marketplace](#step-2-operator-installation-from-red-hat-marketplace)**
-**[Step 3. Verification of operator installation](#step-3-verification-of-operator-installation)**
-**[Step 4. Application installation](#step-4-application-installation)**
-**[Step 5. Hello World example](#step-5-hellow-world-example)**
+* **[Step 1. Prerequisites](#step-1-prerequisites)**
+* **[Step 2. Operator installation from Red Hat Marketplace](#step-2-operator-installation-from-red-hat-marketplace)**
+* **[Step 3. Verification of operator installation](#step-3-verification-of-operator-installation)**
+* **[Step 4. Application installation](#step-4-application-installation)**
+* **[Step 5. Hello World example](#step-5-hellow-world-example)**
 ***
 
 ## Step 1. Prerequisites
