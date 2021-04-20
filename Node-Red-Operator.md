@@ -3,7 +3,10 @@
 This guide will walk you through the quick setup process, including the steps to install the operator from Red Hat Marketplace. This guide includes concise instructions that help you get going through the Node-RED installation process to running a sample application using Node-RED Operator.
 
 ***
-_TOC_
+[[_TOC_]]
+
+***
+
 ### Contents
 * **Step 1: Prerequisites**
 * **Step 2: Operator installation from Red Hat Marketplace**
@@ -54,4 +57,3 @@ type: Opaque
    a. Update channel is selected as alpha by default.
    b. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select node-red from the list of installed namespaces.
    c. On the Approval Strategy section, select Automatic. The approval strategy corresponds to how you want to process operator upgrades.
-
