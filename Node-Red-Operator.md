@@ -51,7 +51,7 @@ type: Opaque
 
 7. Choose the below options:
    1. Update Channel is selected as _**alpha**_ by default.
-   2. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select **_node-red_** from the list of installed namespaces.
+   2. Click the radio button next to the namespace in the cluster where you want to install the Operator. Here, you will select **_nodered_** from the list of installed namespaces.
    3. On the Approval Strategy section, select **_Automatic_**. The approval strategy corresponds to how you want to process operator upgrades.
 
 8. Click **Install**. It may take several minutes for installation to complete.
