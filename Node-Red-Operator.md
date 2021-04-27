@@ -47,7 +47,7 @@ type: Opaque
 
 6. Click the **Install** button. This will redirect you to new window for Operator Installation.
 
-![Operator Install Details](https://github.com/rhm-samples/node-red-operator/blob/master/_images/operator_install_3.png)
+![Operator Install Details](https://github.com/rhm-samples/node-red-operator/blob/master/_images/operator_install_3-1.png)
 
 7. Choose the below options:
    1. Update Channel is selected as _**alpha**_ by default.
