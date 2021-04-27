@@ -98,7 +98,7 @@ To get started,
    2. The simplest deployment without persistent volume enabled, will not be eligible for backup and restore.
    3. If the user wants to avail backup and restore functionality of Node-RED Operator, then he must enable persistent volume during configuration.
    4. This allows the Operator to be configured with a persistent volume in which the flows of Node-RED will be stored and hence there is no data loss.
-   5. If **persistentvolume** is enabled , please ensure that the you set **persistentvolume.storageclass** to a type that allows **Shared** access [i.e. a StorageClass with **Access Mode** of type **ReadWriteMany**]. The Example here shows the StorageClass from IBM Cloud. This may vary depending upon the provisioner setup on each cluster. 
+   5. If **persistentvolume** is enabled , please ensure that the you set **persistentvolume.storageclass** to a type that allows **Shared** access [i.e. a StorageClass with **Access Mode** of type **ReadWriteMany**]. The Example here shows the StorageClass from IBM Cloud. This may vary per cluster. 
 
 ***
 
