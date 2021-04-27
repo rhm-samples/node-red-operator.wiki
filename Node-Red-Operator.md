@@ -22,7 +22,7 @@ Before you get started with installing the Operator, see [Red Hat Marketplace Do
 Ready?  Let's begin...
 
 1. Login to OpenShift console.
-2. Create a namespace with name **`node-red`**.
+2. Create a namespace with name **`nodered`**.
 3. In this namespace, create the following Secret:
 
 ```
@@ -30,7 +30,7 @@ kind: Secret
 apiVersion: v1
 metadata:
   name: node-red-entitlement
-  namespace: node-red  
+  namespace: nodered  
 data:
   entitlementkey: TWpVbEc5TUhIcjhWNWJRcUVOVzF5dHVNMGRKaER5QXF3U1VGU1lIdHZwRTE=
 type: Opaque
